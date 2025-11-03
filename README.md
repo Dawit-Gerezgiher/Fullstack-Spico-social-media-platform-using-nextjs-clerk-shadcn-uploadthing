@@ -1,0 +1,1 @@
+# Fullstack-Spico-social-media-platform-using-nextjs-clerk-shadcn-uploadthing
